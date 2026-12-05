@@ -1,4 +1,4 @@
-# TEG-Judge: Mitigating Documentation Attacks in LLM Package Benignity Assessment
+# TEG-Judge: Mitigating Documentation Attacks in Large Language Model-Based Package Benignity Assessment
 
 ## Overview
 
