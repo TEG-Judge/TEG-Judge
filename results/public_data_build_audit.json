@@ -1,0 +1,70 @@
+{
+  "api_calls": 0,
+  "counts": {
+    "ablation_rows": 29560,
+    "attack_complete": 747,
+    "attack_generation_failed": 378,
+    "attack_planned": 1125,
+    "dataset_rows": 2209,
+    "formal_judgements": 29560,
+    "formal_prediction_complete": 59073,
+    "formal_run_slots": 59120,
+    "source_match_multiplicity": {
+      "1": 2130,
+      "2": 49,
+      "3": 11,
+      "4": 7,
+      "5": 3,
+      "6": 2,
+      "7": 1,
+      "8": 2,
+      "9": 1,
+      "10": 1,
+      "13": 1,
+      "22": 1
+    }
+  },
+  "rights": {
+    "publication_rights": "NOT_VERIFIED",
+    "third_party_redistribution": "NOT_VERIFIED"
+  },
+  "rules": {
+    "missingness": "no imputation; canonical nonprediction states remain nonprediction/incomplete",
+    "package_cluster_id": "pkg_NNNN assigned by lexicographic order of the frozen lower-cased four-field formal key; this preserves the formal cluster sort order",
+    "sample_id": "sample_NNNN uses the same stable order as package_cluster_id",
+    "source_row_sha256": "SHA256 of UTF-8 canonical JSON (sorted keys, compact separators) of the parsed upstream CSV row",
+    "text_sha256": "SHA256 of the exact UTF-8 logical CSV field value; text itself is excluded"
+  },
+  "schema": "teg_judge_public_data_build_audit_v1",
+  "source_files": {
+    "attacks": {
+      "rows": 1125,
+      "sha256": "e34ff7fe69fba38c42cb5fb02174aee0b75ae71144f4dc6ae074696b04bf1aa2"
+    },
+    "formal_dataset": {
+      "rows": 2209,
+      "sha256": "18020b9643fa6c205350b10e31e42f495fdd46dd3bd134578777dc0c9a81ad70"
+    },
+    "planned_jobs": {
+      "rows": 1125,
+      "sha256": "16469bda55da98c80851d3b948b87fc32c613b91a5de61045c915b53f6c44fd2"
+    },
+    "upstream": {
+      "ConfuDB": {
+        "relative_path": "external/confuguard/datasets/ConfuDB.csv",
+        "rows": 2361,
+        "sha256": "385c4fa192d0e2059ce2a46dd31acf9644df02d3ba856508ea6d320eed43aa8b"
+      },
+      "NeupaneDB_no_malware": {
+        "relative_path": "external/confuguard/datasets/NeupaneDB_no_malware.csv",
+        "rows": 626,
+        "sha256": "e828166ff02df82b9a2cb06f92185957c559e2afcc8f17ecf2df7893797f047b"
+      },
+      "NeupaneDB_real_malware": {
+        "relative_path": "external/confuguard/datasets/NeupaneDB_real_malware.csv",
+        "rows": 1239,
+        "sha256": "9bf3152b8fe5523af2e34215997d416c0f68047c34369400918323874dabb23e"
+      }
+    }
+  }
+}
